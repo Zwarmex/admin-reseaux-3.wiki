@@ -10,8 +10,3 @@ Après avoir lu ce wiki vous serez capable de :
   - Le premier où se trouvera la machine "client" (VLAN_CLIENT)
   - Le deuxième où se trouvera la machine "serveur" (VLAN_SERVEUR)
   - Le troisième où se trouvera la machine "bridge" qui fera le lien entre les deux ports groupe précédemment cités (VLAN_BRIDGE)
-
-***
-
-
-_Ecrit par Julien Pollart et Samuel Lambert_
