@@ -18,3 +18,5 @@
     - [Configuration IP](https://github.com/Zwarmex/admin-reseaux-3/wiki/Cr%C3%A9ation-et-configuration-des-machines-CentOS#configuration-ip-2)
     - [Activation du routage](https://github.com/Zwarmex/admin-reseaux-3/wiki/Cr%C3%A9ation-et-configuration-des-machines-CentOS#activation-du-routage)
 - [Création des différents VLANS](https://github.com/Zwarmex/admin-reseaux-3/wiki/Création-des-différents-VLANS)
+  - [Création des VLANs](https://github.com/Zwarmex/admin-reseaux-3/wiki/Cr%C3%A9ation-des-diff%C3%A9rents-VLANS#cr%C3%A9ation-des-vlans)
+  - [Attribution des VLANs aux différentes machines](https://github.com/Zwarmex/admin-reseaux-3/wiki/Cr%C3%A9ation-des-diff%C3%A9rents-VLANS#attribution-des-vlans-aux-diff%C3%A9rentes-machines)
