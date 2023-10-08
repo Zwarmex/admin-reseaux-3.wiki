@@ -61,6 +61,12 @@ ip addr
 sudo systemctl enable NetworkManager
 sudo systemctl start NetworkManager
 ```
+
+Pour créer le serveur web, on va utiliser Apache.
+On va donc l'installer 
+```
+yum install httpd
+```
 ATTENTION: Il ne faut pas oublier d'ouvrir le port 80 du serveur web (fermé de base à cause du firewall):
 ```
 firewall-cmd --zone=public --add-port=80/tcp --permanent
