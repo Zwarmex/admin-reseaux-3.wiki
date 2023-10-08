@@ -1,1 +1,1 @@
-# Création de votre machine CentOS
+# Création de machines CentOS
