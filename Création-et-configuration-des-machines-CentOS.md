@@ -49,8 +49,8 @@ sudo nmtui
 - Sélectionner l'ens192 et éditez la configuration
 - Retirez ce qui se trouve dans périphérique.
 - Configuration IPV4 en manuelle
-- Ajoutez l'adresse ip de votre client suivi de son masque (par ex.: 192.168.20.2/24)
-- Ajoutez sa passerelle (par ex.: 192.168.20.1)
+- Ajoutez l'adresse ip de votre client suivi de son masque (par ex.: 192.168.10.2/24)
+- Ajoutez sa passerelle (par ex.: 192.168.10.1)
 - Sauvegardez
 - Pour mettre a jour les addresses ip il faut faire ces commandes : 
 ```
