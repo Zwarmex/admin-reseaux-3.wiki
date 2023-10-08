@@ -27,12 +27,17 @@ Avant de passer à la création de vos machines vous allez devoir importer l'iso
 
 ## Configuration pour la machine "serveur"
 
+ATTENTION: Il ne faut pas oublier d'ouvrir le port 80 du serveur web (fermé de base à cause du firewall):
+```
+firewall-cmd --zone=public --add-port=80/tcp --permanent
+```
 Tout d'abord, on met les commandes suivantes pour pouvoir activer le routage sur la machine:
+
+## Configuration pour la machine "bridge"
+
 ```
 net.ipv4.ip_forward = 1 dans le fichier se trouvant "/etc/sysctl.conf"
 sysctl -p /etc/sysctl.conf
 service network restart
 ```
 Une fois arrivé ici, le routage est actif, ce qui veut dire que la machine peut fonctionner "comme un routeur".
-
-## Configuration pour la machine "bridge"
