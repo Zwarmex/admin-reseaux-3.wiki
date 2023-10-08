@@ -1,6 +1,7 @@
 Bienvenue sur le wiki !
 Ici vous allez apprendre à créer, configurer et utiliser l'hyperviseur ESXi sur VMWare Workstation.
 Après avoir lu ce wiki vous serez capable de : 
+## LABO 1
 - [Installer l'hyperviseur vmware ESXi sur votre machine locale](https://github.com/Zwarmex/admin-reseaux-3/wiki/Installation-et-configuration-ESXi)
 - [Installer sur cet hyperviseur trois VMs centos 7](https://github.com/Zwarmex/admin-reseaux-3/wiki/Cr%C3%A9ation-et-configuration-des-machines-CentOS)
   - La première puisse servir de client
