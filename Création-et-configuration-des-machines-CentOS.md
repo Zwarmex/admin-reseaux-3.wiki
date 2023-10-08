@@ -1,6 +1,27 @@
 # Création de machines CentOS
 
-## Configuration globales 
+Avant de passer à la création de vos machines vous allez devoir importer l'iso CentOs dans l'ESXi. Pour ce faire : 
+- Rendez vous dans l'onglet "Stockage"
+- Cliquez sur "Nouvelle banque de données"
+- Cliquer sur "Suivant" en sélectionnant bien "Créer une base de données VMFS"
+- Choisissez le nom (datastore2) et choisissez le périphérique disposant de l'espace (le deuxième disque créé lors de la configuration de ESXi) puis cliquez sur suivant.
+- Sélectionner l'option de partitionnement qui vous correspond et créez le disque dur virtuel.
+- Rendez vous sur le disque dur en clique sur le nom précédemment choisi puis "Explorateur de banque de données", "Créer un répertoire" (iso) puis rendez vous dans ce répertoire et cliquez sur "Télécharger" et sélectionner l'iso CentOs.
+
+## Installation et configuration globale
+
+- Rendez vous dans l'onglet "Machine Virtuelles"
+- Cliquez sur "Créez/Enregistrer une machine virtuelle"
+- Cliquez sur "Suivant"
+- Spécifiez le nom (centos-client, centos-server, centos-bridge)
+- Pour "Compatibilité", sélectionnez "Machine Virtuelle ESXi 7.0 U2"
+- Pour "Famille de système d'exploitation invité", sélectionnez "Linux"
+- Pour "Version du SE invité", sélectionnez "CentOS 7 (64 bits)"
+- Sélectionnez le stockage précédemment créer (datastore2)
+- Allez dans l'option "Lecteur de CD/DVD 1" et choisissez l'option "Fichier ISO banque de données" et renseignez l'iso précédemment mis dans le répertoir "iso" dans le datastore2
+- Créez la machine et démarrez la pour la configurer
+
+
 
 ## Configuration pour la machine "client"
 
