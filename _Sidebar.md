@@ -6,4 +6,5 @@
   - [Création de la machine virtuelle avec l'iso ESXi](https://github.com/Zwarmex/admin-reseaux-3/wiki/Installation-et-configuration-ESXi#cr%C3%A9ation-de-la-machine-virtuelle-avec-liso-esxi)
   - [Configuration de la machine ESXi](https://github.com/Zwarmex/admin-reseaux-3/wiki/Installation-et-configuration-ESXi#configuration-de-la-machine-esxi)
 - [Création et configuration des machines CentOS](https://github.com/Zwarmex/admin-reseaux-3/wiki/Création-et-configuration-des-machines-CentOS)
+  -[Prérequis](https://github.com/Zwarmex/admin-reseaux-3/wiki/Création-et-configuration-des-machines-CentOS#prérequis)
 - [Création des différents VLANS](https://github.com/Zwarmex/admin-reseaux-3/wiki/Création-des-différents-VLANS)
