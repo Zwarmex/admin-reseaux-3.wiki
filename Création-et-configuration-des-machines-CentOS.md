@@ -33,6 +33,7 @@ sudo nmtui
 - Configuration IPV4 en manuelle
 - Ajoutez l'adresse ip de votre client suivi de son masque (par ex.: 192.168.20.2/24)
 - Ajoutez sa passerelle (par ex.: 192.168.20.1)
+- Cochez connecter automatiquement en bas de la fenêtre
 - Sauvegardez
 - Pour mettre a jour les addresses ip il faut faire ces commandes : 
 ```
@@ -54,6 +55,7 @@ sudo nmtui
 - Ajoutez l'adresse ip de votre client suivi de son masque (par ex.: 192.168.10.2/24)
 - Ajoutez sa passerelle (par ex.: 192.168.10.1)
 - Sauvegardez
+- Cochez connecter automatiquement en bas de la fenêtre
 - Pour mettre a jour les addresses ip il faut faire ces commandes : 
 ```
 sudo systemctl stop NetworkManager
@@ -87,6 +89,7 @@ sudo nmtui
 - Ajoutez l'adresse ip de votre passerelle de la VLAN_CLIENT suivi de son masque (par ex.: 192.168.20.1/24)
 - Ajoutez l'adresse ip de votre passerelle de la VLAN_SERVER suivi de son masque (par ex.: 192.168.10.1/24)
 - Ajoutez sa passerelle (par ex.: 192.168.1.1)
+- Cochez connecter automatiquement en bas de la fenêtre
 - Sauvegardez
 ### Activation du routage
 Tout d'abord, on met les commandes suivantes pour pouvoir activer le routage sur la machine:
