@@ -36,24 +36,31 @@ sudo nmtui
 - Pour mettre a jour les addresses ip il faut faire ces commandes : 
 ```
 sudo systemctl stop NetworkManager
-```
-```
 sudo systemctl disable NetworkManager
-```
-```
 sudo systemctl restart network
-```
-```
 ip addr
-```
-```
 sudo systemctl enable NetworkManager
-```
-```
 sudo systemctl start NetworkManager
 ```
 ## Configuration pour la machine "serveur"
-
+```
+sudo nmtui
+```
+- Sélectionner l'ens192 et éditez la configuration
+- Retirez ce qui se trouve dans périphérique.
+- Configuration IPV4 en manuelle
+- Ajoutez l'adresse ip de votre client suivi de son masque (par ex.: 192.168.20.2/24)
+- Ajoutez sa passerelle (par ex.: 192.168.20.1)
+- Sauvegardez
+- Pour mettre a jour les addresses ip il faut faire ces commandes : 
+```
+sudo systemctl stop NetworkManager
+sudo systemctl disable NetworkManager
+sudo systemctl restart network
+ip addr
+sudo systemctl enable NetworkManager
+sudo systemctl start NetworkManager
+```
 ATTENTION: Il ne faut pas oublier d'ouvrir le port 80 du serveur web (fermé de base à cause du firewall):
 ```
 firewall-cmd --zone=public --add-port=80/tcp --permanent
