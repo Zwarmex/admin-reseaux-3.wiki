@@ -1,1 +1,1 @@
-_Ecrit par Julien Pollart et Samuel Lambert_
+_Ecrit par **Julien Pollart** et **Samuel Lambert**_
