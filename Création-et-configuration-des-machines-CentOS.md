@@ -27,4 +27,12 @@ Avant de passer à la création de vos machines vous allez devoir importer l'iso
 
 ## Configuration pour la machine "serveur"
 
+Tout d'abord, on met les commandes suivantes pour pouvoir activer le routage sur la machine:
+```
+net.ipv4.ip_forward = 1 dans le fichier se trouvant "/etc/sysctl.conf"
+sysctl -p /etc/sysctl.conf
+service network restart
+```
+Une fois arrivé ici, le routage est actif, ce qui veut dire que la machine peut fonctionner "comme un routeur".
+
 ## Configuration pour la machine "bridge"
