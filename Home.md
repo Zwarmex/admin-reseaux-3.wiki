@@ -9,4 +9,3 @@ Après avoir lu ce wiki vous serez capable de :
 - [Configurez le vswitch de votre hyperviseur afin d’avoir trois ports groups (VLANs)](https://github.com/Zwarmex/admin-reseaux-3/wiki/Création-des-différents-VLANS)
   - Le premier où se trouvera la machine "client" (VLAN_CLIENT)
   - Le deuxième où se trouvera la machine "serveur" (VLAN_SERVEUR)
-  - Le troisième où se trouvera la machine "bridge" qui fera le lien entre les deux ports groupe précédemment cités (VLAN_BRIDGE)
