@@ -1,7 +1,7 @@
 # Création des VLANs
 
 - Rendez vous dans l'onglet "Mise en réseau" et cliquer sur "Ajouter un groupe de ports"
-- Chosissez le nom de votre VLAN (VLAN_SERVER, VLAN_CLIENT, VLAN_BRIDGE) et choisissez l'id du VLAN (dans l'ordre 1, 2, 3)
+- Chosissez le nom de votre VLAN (VLAN_SERVER, VLAN_CLIENT) et choisissez l'id du VLAN (dans l'ordre 10, 20)
 
 # Attribution des VLANs aux différentes machines
 
