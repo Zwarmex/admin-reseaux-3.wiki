@@ -31,10 +31,10 @@ ATTENTION: Il ne faut pas oublier d'ouvrir le port 80 du serveur web (fermé de 
 ```
 firewall-cmd --zone=public --add-port=80/tcp --permanent
 ```
-Tout d'abord, on met les commandes suivantes pour pouvoir activer le routage sur la machine:
+
 
 ## Configuration pour la machine "bridge"
-
+Tout d'abord, on met les commandes suivantes pour pouvoir activer le routage sur la machine:
 ```
 net.ipv4.ip_forward = 1 dans le fichier se trouvant "/etc/sysctl.conf"
 sysctl -p /etc/sysctl.conf
