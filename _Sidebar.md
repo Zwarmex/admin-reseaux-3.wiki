@@ -20,3 +20,5 @@
 - [Création des différents VLANS](https://github.com/Zwarmex/admin-reseaux-3/wiki/Création-des-différents-VLANS)
   - [Création des VLANs](https://github.com/Zwarmex/admin-reseaux-3/wiki/Cr%C3%A9ation-des-diff%C3%A9rents-VLANS#cr%C3%A9ation-des-vlans)
   - [Attribution des VLANs aux différentes machines](https://github.com/Zwarmex/admin-reseaux-3/wiki/Cr%C3%A9ation-des-diff%C3%A9rents-VLANS#attribution-des-vlans-aux-diff%C3%A9rentes-machines)
+
+## [LABO 2](https://github.com/Zwarmex/admin-reseaux-3/wiki/LABO-2)
