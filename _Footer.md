@@ -1,1 +1,1 @@
-_Ecrit par **Julien Pollart** et **Samuel Lambert**_
+_Ecrit par **Julien Pollart**, **Samuel Lambert** et **Martin Hayot**_
