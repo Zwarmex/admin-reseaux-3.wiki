@@ -95,6 +95,15 @@ Une fois le système installé, effectuez les étapes suivantes :
 ![Screenshot 2024-08-18 at 15 37 35](https://github.com/user-attachments/assets/f5741293-b332-4fe9-871d-d72a4ff621cd)
 ![Screenshot 2024-08-18 at 15 37 54](https://github.com/user-attachments/assets/376f134c-e1c4-4843-9bcc-9ebe7187cea1)
 
+Vérification avec : 
+
+- dcdiag 
+
+![Screenshot 2024-08-18 at 20 42 48](https://github.com/user-attachments/assets/17aa9394-2dd0-41e7-8aa8-b3d8d46d9135)
+
+- dcdiag /test:DNS
+
+![dcdiag testDNS](https://github.com/user-attachments/assets/c52a635d-f122-4617-b2c6-4c19107a5cf0)
 
 
 # 3. Installtion des autres VMs
